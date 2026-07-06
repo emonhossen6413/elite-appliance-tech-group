@@ -1,0 +1,225 @@
+/* =========================
+   Elite Appliance Tech Group
+   style.css
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fa;
+    color:#333;
+    line-height:1.7;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Header */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:#0B3C78;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+
+header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo{
+    height:70px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FFD200;
+}
+
+/* Hero */
+
+.hero{
+    background:linear-gradient(rgba(11,60,120,.82),rgba(11,60,120,.82)),
+    url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    min-height:600px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:#fff;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+/* Button */
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#FFD200;
+    color:#000;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ffb300;
+    transform:translateY(-3px);
+}
+
+/* Sections */
+
+section{
+    padding:80px 0;
+}
+
+h2{
+    text-align:center;
+    color:#0B3C78;
+    margin-bottom:35px;
+    font-size:38px;
+}
+
+section p{
+    font-size:18px;
+}
+
+/* Grid */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* Card */
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0B3C78;
+    margin-bottom:15px;
+}
+
+/* Why */
+
+.why{
+    background:#eef5fc;
+}
+
+/* Contact */
+
+#contact{
+    text-align:center;
+}
+
+#contact p{
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+iframe{
+    margin-top:30px;
+    border-radius:12px;
+}
+
+/* Footer */
+
+footer{
+    background:#0B3C78;
+    color:#fff;
+    text-align:center;
+    padding:30px 0;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+header .container{
+    flex-direction:column;
+}
+
+.logo{
+    margin-bottom:15px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.hero{
+    min-height:500px;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+h2{
+    font-size:30px;
+}
+
+section{
+    padding:60px 0;
+}
+
+}
